@@ -1,0 +1,3 @@
+fady,15,876543,09876543,football,yes,400
+fady,15,876543,09876543,football,yes,400
+fady,19,098765345,01234567,swimming,yes,100

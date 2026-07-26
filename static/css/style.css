@@ -1,0 +1,103 @@
+:root {
+    --primary-color: #4f46e5;
+    --primary-hover: #4338ca;
+    --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --card-border: rgba(255, 255, 255, 0.1);
+    --text-color: #f8fafc;
+}
+
+body {
+    background: var(--bg-gradient);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+.navbar {
+    background: rgba(15, 23, 42, 0.8) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--card-border);
+}
+
+.custom-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    transition: transform 0.3s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}
+
+.form-control, .form-select {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid var(--card-border);
+    color: #fff;
+    border-radius: 8px;
+}
+
+.form-control:focus, .form-select:focus {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    box-shadow: 0 0 0 0.25rem rgba(79, 70, 229, 0.25);
+    border-color: var(--primary-color);
+}
+
+.table-dark {
+    background: transparent;
+}
+/* تغيير لون الكلام اللي بيتكتب جوه الخانات */
+.form-control, .form-select {
+    color: #ffffff !important; /* لون أبيض واضح */
+    background-color: rgba(255, 255, 255, 0.12) !important; /* خلفية الخانة نفسها */
+}
+
+/* تغيير لون النص التوضيحي (Placeholder) لتسهيل قراءته */
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7) !important; /* أبيض فاتح وواضح */
+    opacity: 1;
+}
+
+/* لتغيير لون العناوين والطباعات الرئيسية إذا أردت */
+h1, h2, h3, h4, h5, h6, label {
+    color: #ffffff !important;
+}
+/* ضبط شكل القائمة المنسدلة نفسها */
+.form-select {
+    background-color: rgba(255, 255, 255, 0.12) !important;
+    color: #ffffff !important;
+}
+
+/* ضبط خلفية ولون الخيارات الداخليّة جوه القائمة المنسدلة */
+.form-select option {
+    background-color: #1e1b4b !important; /* خلفية كحلي داكنة تتماشى مع المظهر */
+    color: #ffffff !important;           /* نص أبيض واضح جداً */
+    padding: 10px;
+}
+/* توضيح النص الفرعي والوصف في الكروت */
+.text-muted {
+    color: rgba(255, 255, 255, 0.75) !important; /* لون أبيض شفاف وواضح جداً */
+    font-size: 0.95rem;                          /* تكبير الخط سنة بسيطة لسهولة القراءة */
+}
+
+/* توضيح أي نصوص دقيقة أو وصف جوه الكروت */
+.custom-card p {
+    color: #cbd5e1 !important; /* لون رمادي فاتح مريح للعين ومقروء */
+}

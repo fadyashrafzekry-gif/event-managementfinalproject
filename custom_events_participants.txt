@@ -1,0 +1,2 @@
+{"name": "fady", "age": "15", "user_id": "876543", "phone": "09876543", "event": "fady", "paid": "yes", "amount": "100"}
+{"name": "dedwee", "age": "87654", "user_id": "876543", "phone": "76543", "event": "dfrererg", "paid": "yes", "amount": "100000"}

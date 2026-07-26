@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="/">🚀 EventHub</a>
+        </div>
+    </nav>
+
+    <div class="container my-5 text-center">
+        <h1 class="display-4 fw-bold mb-3">Event Management Portal</h1>
+        <p class="lead text-muted mb-5">Please select your portal to continue</p>
+
+        <div class="row g-4 justify-content-center">
+            <!-- 1. User Registration -->
+            <div class="col-md-4">
+                <div class="custom-card h-100 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="fs-1 mb-3">📝</div>
+                        <h3>User Portal</h3>
+                        <p class="text-muted">Register participants for technical, sports, art, and custom events.</p>
+                    </div>
+                    <a href="/register" class="btn btn-primary w-100 mt-3">Register for Events</a>
+                </div>
+            </div>
+
+            <!-- 2. Manage Events -->
+            <div class="col-md-4">
+                <div class="custom-card h-100 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="fs-1 mb-3">⚙️</div>
+                        <h3>Manage Events</h3>
+                        <p class="text-muted">Add new custom events or remove existing events from the system.</p>
+                    </div>
+                    <a href="/manager?view=events" class="btn btn-outline-light w-100 mt-3">Manager Access</a>
+                </div>
+            </div>
+
+            <!-- 3. View & Export Data -->
+            <div class="col-md-4">
+                <div class="custom-card h-100 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="fs-1 mb-3">📊</div>
+                        <h3>Data & Reports</h3>
+                        <p class="text-muted">View participant registrations and export/download reports in Excel/CSV format.</p>
+                    </div>
+                    <a href="/manager?view=data" class="btn btn-outline-light w-100 mt-3">Export Data Access</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
